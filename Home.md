@@ -1,1 +1,1 @@
-[See Installing]()
+[See Installing](https://github.com/ddavison/emotes2emoji/wiki/Installing)
